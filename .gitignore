@@ -1,0 +1,86 @@
+### --- Java --- ###
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+# Build tools
+.gradle/
+build/
+target/
+.mvn/
+
+### --- JavaScript / Node.js --- ###
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+dist/
+build/
+.env
+
+### --- Rust --- ###
+/target/
+**/*.rs.bk
+Cargo.lock # Opsional: Hapus jika ini adalah project library
+
+### --- Go --- ###
+# Binaries and archives
+bin/
+pkg/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+### --- Python --- ###
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.env
+build/
+dist/
+
+### --- Scala (SBT) --- ###
+.cache/
+.history/
+.lib/
+dist/
+target/
+lib_managed/
+src_managed/
+project/boot/
+project/plugins/project/
+
+### --- C / C++ --- ###
+# Object files
+*.o
+*.obj
+*.ko
+*.so
+*.dylib
+*.dll
+# Executables
+*.exe
+*.out
+*.app
+# Build directories
+build/
+CMakeCache.txt
+CMakeFiles/
+Makefile
+
+### --- IDE & OS (Umum) --- ###
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

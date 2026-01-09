@@ -1,0 +1,17 @@
+[project]
+name = "exp1"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Hendri Karisma",email = "situkangsayur@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "jupyter (>=1.1.1,<2.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
